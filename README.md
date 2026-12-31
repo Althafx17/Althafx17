@@ -3,8 +3,8 @@
 <img width="735" height="412" alt="code cool" src="https://github.com/user-attachments/assets/9dd94ea5-3268-4a1e-a419-171feb2176f1" />
 
 
-**Full Stack Developer | MERN | Software Engineering | AI**
-I build practical web applications with a focus on clean interfaces, reliable backend systems, and scalable development.
+** Software Engineer | Full Stack Developer | MERN | AI **
+A software engineer with professional web expertise ,I build practical web applications with a focus on clean interfaces, reliable backend systems, and scalable development .
 
 X. **What I Do**
 - Build full-stack applications using the **MERN stack**
@@ -12,7 +12,8 @@ X. **What I Do**
 - Design and integrate **REST APIs** and database-driven applications
 - Work with **MongoDB, MySQL & Firebase**
 - Explore **AI integration, automation and modern web technologies**
-- Turn NEW ideas and requirements into functional software products
+- i worked enough with git and github **
+- Turn NEW ideas and requirements into functional software products by collab and freelancing 
 
 X. **Currently Exploring**
 
