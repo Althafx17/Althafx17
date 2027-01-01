@@ -4,7 +4,9 @@
 
 
 ** Software Engineer | Full Stack Developer | MERN | AI **
-A software engineer with professional web expertise ,I build practical web applications with a focus on clean interfaces, reliable backend systems, and scalable development .
+
+A software engineer with professional web expertise 
+I build practical web applications with a focus on clean interfaces, reliable backend systems, and scalable development .
 
 X. **What I Do**
 - Build full-stack applications using the **MERN stack**
